@@ -1,0 +1,77 @@
+﻿<Window x:Class="MainWindow"
+        x:ClassModifier="public"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Треугольник"
+        Height="550" Width="800"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <GroupBox Header="Треугольник 1" Grid.Row="0" Grid.Column="0" Margin="5">
+            <StackPanel Margin="10">
+                <Label Content="Стороны:" FontWeight="Bold"/>
+                <StackPanel Orientation="Horizontal" Margin="0,5">
+                    <Label Content="a:" Width="30"/>
+                    <TextBox x:Name="txtA1" Width="100" Margin="5,0"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" Margin="0,5">
+                    <Label Content="b:" Width="30"/>
+                    <TextBox x:Name="txtB1" Width="100" Margin="5,0"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" Margin="0,5">
+                    <Label Content="c:" Width="30"/>
+                    <TextBox x:Name="txtC1" Width="100" Margin="5,0"/>
+                </StackPanel>
+                <Button x:Name="btnUpdate1" Content="Обновить треугольник" Margin="0,10" Click="BtnUpdate1_Click"/>
+                <Separator Margin="0,10"/>
+                <Label Content="Информация:" FontWeight="Bold"/>
+                <TextBlock x:Name="tbInfo1" TextWrapping="Wrap" Margin="0,5"/>
+                <TextBlock x:Name="tbArea1" Margin="0,5"/>
+                <TextBlock x:Name="tbPerimeter1" Margin="0,5"/>
+                <TextBlock x:Name="tbBool1" Margin="0,5"/>
+            </StackPanel>
+        </GroupBox>
+
+        <GroupBox Header="Треугольник 2" Grid.Row="0" Grid.Column="1" Margin="5">
+            <StackPanel Margin="10">
+                <Label Content="Стороны:" FontWeight="Bold"/>
+                <StackPanel Orientation="Horizontal" Margin="0,5">
+                    <Label Content="a:" Width="30"/>
+                    <TextBox x:Name="txtA2" Width="100" Margin="5,0"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" Margin="0,5">
+                    <Label Content="b:" Width="30"/>
+                    <TextBox x:Name="txtB2" Width="100" Margin="5,0"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" Margin="0,5">
+                    <Label Content="c:" Width="30"/>
+                    <TextBox x:Name="txtC2" Width="100" Margin="5,0"/>
+                </StackPanel>
+                <Button x:Name="btnUpdate2" Content="Обновить треугольник" Margin="0,10" Click="BtnUpdate2_Click"/>
+                <Separator Margin="0,10"/>
+                <Label Content="Информация:" FontWeight="Bold"/>
+                <TextBlock x:Name="tbInfo2" TextWrapping="Wrap" Margin="0,5"/>
+                <TextBlock x:Name="tbArea2" Margin="0,5"/>
+                <TextBlock x:Name="tbPerimeter2" Margin="0,5"/>
+                <TextBlock x:Name="tbBool2" Margin="0,5"/>
+            </StackPanel>
+        </GroupBox>
+
+        <WrapPanel Grid.Row="1" Grid.ColumnSpan="2" HorizontalAlignment="Center" Margin="0,10">
+            <Button x:Name="btnCompareLess" Content="Площадь 1 &lt; 2" Width="150" Margin="5"
+                    Click="BtnCompareLess_Click"/>
+            <Button x:Name="btnCompareGreater" Content="Площадь 1 &gt; 2" Width="150" Margin="5"
+                    Click="BtnCompareGreater_Click"/>
+            <Button x:Name="btnCopy" Content="Скопировать треугольник 1 → 2" Width="200" Margin="5"
+                    Click="BtnCopy_Click"/>
+        </WrapPanel>
+    </Grid>
+</Window>
